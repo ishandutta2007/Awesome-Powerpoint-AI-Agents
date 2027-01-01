@@ -108,6 +108,9 @@ Sorted descending by GitHub_Stars ⭐.
 - ⚡ **[AI-Presentation-Generator](https://github.com/mshumer/ai-presentation-generator)** [![Stars](https://img.shields.io/github/stars/mshumer/ai-presentation-generator?style=social&color=white)](https://github.com/mshumer/ai-presentation-generator/stargazers)  
   A "Zero API Key" approach utilizing free-tier Hugging Face models. Highly accessible for students and hobbyists without paid LLM accounts.
 
+- 🎬 **[KinetiDeck](https://github.com/claptbyvinny/kinetideck)** [![Stars](https://img.shields.io/github/stars/claptbyvinny/kinetideck?style=social&color=white)](https://github.com/claptbyvinny/kinetideck/stargazers)  
+  Animation-first PowerPoint workspace for AI agents: compiles a code-defined timeline into fully editable .pptx with native animation XML, synthesized soundtracks, and a preview/QA pipeline that runs without PowerPoint.
+
 ### Community Favorites & Tools 🛠️
 
 - 🤖 **[SlideAI](https://github.com/siddhesh-desai/SlideAI)** [![Stars](https://img.shields.io/github/stars/siddhesh-desai/SlideAI?style=social&color=white)](https://github.com/siddhesh-desai/SlideAI/stargazers) — Automatic PPT creator powered by OpenAI and Bing search.
